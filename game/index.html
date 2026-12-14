@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dusk Pier — One Quiet Day of Fishing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <section id="pond-wrap">
+    <canvas id="pond" width="920" height="720" aria-label="Fishing scene: pier, water, line and fish"></canvas>
+    <div id="banner" hidden></div>
+    <div id="catch-card" hidden></div>
+  </section>
+  <aside id="panel">
+    <header id="title-block">
+      <h1>Dusk Pier</h1>
+      <p class="subtitle">one quiet day of fishing</p>
+    </header>
+    <div id="day-strip">
+      <div class="stat"><span class="stat-label">Day</span><strong id="stat-day">1</strong></div>
+      <div class="stat"><span class="stat-label">Time</span><strong id="stat-time">Morning</strong></div>
+      <div class="stat"><span class="stat-label">Casts left</span><strong id="stat-casts">12</strong></div>
+      <div class="stat"><span class="stat-label">Coins</span><strong id="stat-coins">0</strong></div>
+    </div>
+    <div id="spot-row" role="group" aria-label="Fishing spot">
+      <button class="spot-btn" data-spot="0">1 · Old Pier</button>
+      <button class="spot-btn" data-spot="1">2 · River Mouth</button>
+      <button class="spot-btn" data-spot="2">3 · Reef Rocks</button>
+    </div>
+    <p id="hint">Hold <b>SPACE</b> or mouse to charge the cast, release to throw. Aim with mouse or ← →.</p>
+    <div id="tabs">
+      <button id="tab-log" class="tab active">Catch Log</button>
+      <button id="tab-shop" class="tab">Tackle Shop</button>
+    </div>
+    <section id="log-pane">
+      <div id="log-summary">
+        <div><span class="stat-label">Caught today</span><strong id="log-count">0 fish</strong></div>
+        <div><span class="stat-label">Day's worth</span><strong id="log-worth">0 coins</strong></div>
+        <div><span class="stat-label">Best catch</span><strong id="log-best">—</strong></div>
+      </div>
+      <ul id="log-list"></ul>
+      <p id="log-empty">Nothing in the basket yet. The water is patient; be patient back.</p>
+    </section>
+    <section id="shop-pane" hidden>
+      <p class="shop-note">Sell the day's catch at dusk, spend coins here. Better gear casts farther, holds harder, and tempts rarer fish.</p>
+      <ul id="shop-list"></ul>
+    </section>
+    <footer id="controls-help">
+      <span><b>Hold</b> cast / reel</span><span><b>Tap</b> hook the bite</span>
+      <span><b>1–3</b> spot</span><span><b>B</b> shop</span><span><b>M</b> sound</span><span><b>R</b> new day</span>
+    </footer>
+  </aside>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
